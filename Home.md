@@ -6,7 +6,7 @@ Welcome to the **Intelligent Quantum Transmutation** wiki! Here you will find al
 
 - [Getting Started](https://github.com/SudoEmad/IntelligentQuantumTransmutation/wiki/Getting-Started)
 - [Concepts Overview](https://github.com/SudoEmad/IntelligentQuantumTransmutation/wiki/Concepts-Overview)
-- [Installation Guide](https://github.com/SudoEmad/IntelligentQuantumTransmutation/wiki/Installation-Guide)
+- [Installation Guide](https://github.com/SudoEmad/IntelligentQuantumTransmutation/wiki/Getting-Started)
 - [Usage Examples](https://github.com/SudoEmad/IntelligentQuantumTransmutation/wiki/Usage-Examples)
 - [Development Guide](https://github.com/SudoEmad/IntelligentQuantumTransmutation/wiki/Development-Guide)
 - [Contributing](https://github.com/SudoEmad/IntelligentQuantumTransmutation/wiki/Contributing)
