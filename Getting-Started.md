@@ -20,4 +20,3 @@ This page will guide you through the basics of setting up and using the **Intell
    ```sh
    python3 iqt_algorithm.py
    ```
-For more detailed information, refer to the [Installation Guide](https://github.com/SudoEmad/IntelligentQuantumTransmutation/wiki/Installation-Guide). 
