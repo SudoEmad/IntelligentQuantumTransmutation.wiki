@@ -1,5 +1,3 @@
-# Getting Started
-
 This page will guide you through the basics of setting up and using the **Intelligent Quantum Transmutation** project.
 
 ## Prerequisites
